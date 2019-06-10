@@ -52,7 +52,7 @@
 
 ## Update an open channel's metadata
 
-## delete an open channel's metadata
+## Delete an open channel's metadata
 
 ## View an open channel's metacounter
 
