@@ -1,14 +1,51 @@
-## List open channels
+All of the below documentation assumes that you have run the following in your python console first:
 
-## View an open channel
+```python
+import sendbird
+sendbird.api_token = "Your Sendbird API Token here"
+```
 
-## Create an open channel
+## [List open channels](https://docs.sendbird.com/platform/open_channel#3_list_channels)
+```python
+sendbird.OpenChannel.list()
+```
 
-## Update an open channel
+## [View an open channel](https://docs.sendbird.com/platform/open_channel#3_view_a_channel)
+```python
+channel = sendbird.OpenChannel.retrieve('channel_url_here')
+```
 
-## Delete an open channel
+## [Create an open channel](https://docs.sendbird.com/platform/open_channel#3_create_a_channel)
+```python
+channel = sendbird.OpenChannel.create(
+  name='Channel Name here',
+  channel_url='Channel URL here',
+  cover_url='https://image.url' # URL of image to be uploaded here
+)
+```
 
-## List participants
+
+## [Update an open channel](https://docs.sendbird.com/platform/open_channel#3_update_a_channel)
+```python
+channel = sendbird.OpenChannel.retrieve('channel1')
+channel.update(
+  name='New Channel Name here',
+  channel_url='New Channel URL here',
+  cover_url='https://image.url' # URL of image to be uploaded here
+)
+```
+
+## [Delete an open channel](https://docs.sendbird.com/platform/open_channel#3_delete_a_channel)
+```python
+channel = sendbird.OpenChannel.retrieve('channel1')
+channel.delete()
+```
+
+## [List participants](https://docs.sendbird.com/platform/open_channel#3_list_participants)
+```python
+channel = sendbird.OpenChannel.retrieve('channel1')
+channel.list_participants()
+```
 
 ## Freeze an open channel
 
