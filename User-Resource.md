@@ -1,10 +1,37 @@
-## List users
+All of the below documentation assumes that you have run the following in your console first:
 
-## View a user
+```
+import sendbird
+sendbird.api_token = "Your Sendbird API Token here"
+```
 
-## Create a user
+## [List users](https://docs.sendbird.com/platform/user#3_list_users)
+```python
+sendbird.User.list()
+```
 
-## Update a user
+## [View a user](https://docs.sendbird.com/platform/user#3_view_a_user)
+```python
+user = sendbird.User.retrieve('professorragna')
+```
+
+## [Create a user](https://docs.sendbird.com/platform/user#3_create_a_user)
+```python
+sendbird.User.create(
+  user_id='professorragna',
+  nickname='Professor Ragna',
+  profile_url='https://image.url' # URL of image that you'd like to upload
+)
+```
+
+## [Update a user](https://docs.sendbird.com/platform/user#3_update_a_user)
+```python
+user = sendbird.User.retrieve('professorragna')
+user.update(
+  nickname='New Nickname',
+  profile_url='New URL'
+)
+```
 
 ## Delete a user
 
