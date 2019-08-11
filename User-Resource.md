@@ -1,6 +1,6 @@
-All of the below documentation assumes that you have run the following in your console first:
+All of the below documentation assumes that you have run the following in your python console first:
 
-```
+```python
 import sendbird
 sendbird.api_token = "Your Sendbird API Token here"
 ```
@@ -33,7 +33,13 @@ user.update(
 )
 ```
 
-## Delete a user
+## [Delete a user](https://docs.sendbird.com/platform/user#3_delete_a_user)
+```python
+user = sendbird.User.retrieve('professorragna')
+user.delete()
+```
+
+
 
 ## List user's group channels
 
