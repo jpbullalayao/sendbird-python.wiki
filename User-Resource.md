@@ -39,15 +39,15 @@ user = sendbird.User.retrieve('professorragna')
 user.delete()
 ```
 
+## [List user's group channels](https://docs.sendbird.com/platform/user#3_list_my_group_channels)
 
+## [Leave all group channels](https://docs.sendbird.com/platform/user#3_leave_my_group_channels)
 
-## List user's group channels
+## [View user's number of unread messages](https://docs.sendbird.com/platform/user#3_view_number_of_unread_messages)
 
-## View user's number of unread messages
+## [View user's number of unread items](https://docs.sendbird.com/platform/user#3_view_number_of_unread_items)
 
-## View user's number of unread items
-
-## Mark all messages as read
+## [Mark all messages as read]()
 
 ## Block a user
 
